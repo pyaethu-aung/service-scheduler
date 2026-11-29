@@ -6,7 +6,7 @@ name: service-scheduler
 
 services:
   postgres:
-    image: postgres:18
+    image: postgres:19
     environment:
       POSTGRES_USER: scheduler
       POSTGRES_PASSWORD: scheduler
